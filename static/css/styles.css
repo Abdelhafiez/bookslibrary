@@ -1,0 +1,63 @@
+/* Main layout */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Form styles */
+.form-container {
+    max-width: 28rem;
+    margin: 0 auto;
+}
+
+/* Button styles */
+.btn {
+    @apply px-4 py-2 rounded-md font-medium transition-colors duration-200;
+}
+
+.btn-primary {
+    @apply bg-blue-600 text-white hover:bg-blue-700;
+}
+
+.btn-secondary {
+    @apply bg-gray-200 text-gray-800 hover:bg-gray-300;
+}
+
+/* Card styles */
+.card {
+    @apply bg-white rounded-lg shadow-md overflow-hidden;
+}
+
+/* Alert styles */
+.alert {
+    @apply p-4 rounded-md mb-4;
+}
+
+.alert-error {
+    @apply bg-red-100 border-l-4 border-red-500 text-red-700;
+}
+
+.alert-success {
+    @apply bg-green-100 border-l-4 border-green-500 text-green-700;
+}
+
+/* Navigation */
+.nav-link {
+    @apply px-3 py-2 rounded-md text-sm font-medium transition-colors duration-200;
+}
+
+.nav-link:hover {
+    @apply bg-blue-700 bg-opacity-25;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+    .container {
+        @apply px-4;
+    }
+}

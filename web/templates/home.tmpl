@@ -1,0 +1,23 @@
+{{template "base" .}}
+
+{{define "content"}}
+<div class="bg-white rounded-lg shadow overflow-hidden">
+    <div class="p-6">
+        <div class="flex justify-between items-center mb-6">
+            <h1 class="text-2xl font-bold text-gray-900">Welcome to Book Library</h1>
+            <a href="/books/add" class="px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500">
+                Add Book
+            </a>
+        </div>
+        
+        <div class="bg-white shadow overflow-hidden sm:rounded-md">
+            <ul class="divide-y divide-gray-200">
+                <!-- Book items will be listed here -->
+                <li class="p-4 bg-gray-50">
+                    <p class="text-sm text-gray-500">No books in the library yet. Add your first book!</p>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+{{end}}
